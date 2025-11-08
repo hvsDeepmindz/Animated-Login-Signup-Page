@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+html {
+  font-size: 100%;
+}
+body,
+#root {
+  height: 100%
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui
+}
+
+::-webkit-scrollbar {
+  display: none
+}
